@@ -1,0 +1,174 @@
+﻿item_id,category,item_name,punjabi_name,price,available,featured,sort_order
+SG001,Breakfast,Plain Parantha,ਸਾਦਾ ਪਰੌਂਠਾ,80,TRUE,FALSE,1
+SG002,Breakfast,Aloo Parantha,ਆਲੂ ਪਰੌਂਠਾ,90,TRUE,FALSE,2
+SG003,Breakfast,Gobi Parantha,ਗੋਭੀ ਪਰੌਂਠਾ,100,TRUE,FALSE,3
+SG004,Breakfast,Onion Parantha,ਪਿਆਜ ਪਰੌਂਠਾ,90,TRUE,FALSE,4
+SG005,Breakfast,Mix Parantha,ਮਿਕਸ ਪਰੌਂਠਾ,100,TRUE,FALSE,5
+SG006,Breakfast,Paneer Parantha,ਪਨੀਰ ਪਰੌਂਠਾ,120,TRUE,FALSE,6
+SG007,Breakfast,Puri Bhaji (3 Pcs),ਪੂਰੀ ਭਾਜੀ,360,TRUE,FALSE,7
+SG008,Breakfast,Aloo Kulcha (Gravy),ਆਲੂ ਕੁਲਚਾ (ਗਰੇਵੀ),300,TRUE,FALSE,8
+SG009,Breakfast,Paneer Kulcha (Gravy),ਪਨੀਰ ਕੁਲਚਾ (ਗਰੇਵੀ),380,TRUE,FALSE,9
+SG010,Breakfast,Boiled Vegetables,ਉਬਲੀਆਂ ਸਬਜ਼ੀਆਂ,280,TRUE,FALSE,10
+SG011,Breakfast,Butter Toast (4 Pcs),ਮੱਖਣ ਟੋਸਟ,80,TRUE,FALSE,11
+SG012,Breakfast,Veg Sandwich (4 Pcs),ਵੈੱਜ ਸੈਂਡਵਿੱਚ,100,TRUE,FALSE,12
+SG013,Breakfast,Grilled Sandwich,ਗਰਿਲਡ ਸੈਂਡਵਿੱਚ,140,TRUE,FALSE,13
+SG014,Breakfast,Cheese Grilled Sandwich,ਪਨੀਰ ਗਰਿਲਡ ਸੈਂਡਵਿੱਚ,160,TRUE,FALSE,14
+SG015,Breakfast,Dahi (1 Bowl),ਦਹੀਂ,40,TRUE,FALSE,15
+SG016,Breakfast,Kadni Dahi (1 Bowl),ਕਾੜ੍ਹਨੀ ਦਾ ਦਹੀਂ,60,TRUE,FALSE,16
+SG017,Breakfast,Desi Butter (1 Pc),ਦੇਸੀ ਮੱਖਣ,40,TRUE,FALSE,17
+SG018,Water,Seasonal Fresh Juice,ਮੌਸਮੀ ਤਾਜ਼ਾ ਜੂਸ,120,TRUE,FALSE,18
+SG019,Water,Virgin Mojito,ਵਰਜਨ ਮਜੀਟੋ,100,TRUE,FALSE,19
+SG020,Water,Fresh Lemon Soda,ਤਾਜ਼ਾ ਨਿੰਬੂ ਸੋਡਾ,70,TRUE,FALSE,20
+SG021,Water,"Fresh Lemon Water (Salted, Sweet)",ਤਾਜ਼ਾ ਨਿੰਬੂ ਪਾਣੀ,80,TRUE,FALSE,21
+SG022,Water,Mineral Water,ਮਿਨਰਲ ਪਾਣੀ,MRP,TRUE,FALSE,22
+SG023,Water,Cold Drink (1 Glass: Coke/Limca/Fanta),ਕੋਲਡ ਡਰਿੰਕ,30,TRUE,FALSE,23
+SG024,Water,Cane,ਕੇਨ,MRP,TRUE,FALSE,24
+SG025,Beverages,Special Tea,ਸਪੈਸ਼ਲ ਚਾਹ,30,TRUE,FALSE,25
+SG026,Beverages,Milk Tea,ਦੁੱਧ ਵਾਲੀ ਚਾਹ,40,TRUE,FALSE,26
+SG027,Beverages,Kullad Tea,ਕੁੱਲੜ ਵਾਲੀ ਚਾਹ,40,TRUE,FALSE,27
+SG028,Beverages,Hot Milk,ਗਰਮ ਦੁੱਧ,40,TRUE,FALSE,28
+SG029,Beverages,Lemon Tea,ਨਿੰਬੂ ਵਾਲੀ ਚਾਹ,40,TRUE,FALSE,29
+SG030,Beverages,Hot Coffee,ਗਰਮ ਕੌਫੀ,80,TRUE,FALSE,30
+SG031,Beverages,Cold Coffee,ਕੋਲਡ ਕੌਫੀ,120,TRUE,FALSE,31
+SG032,Beverages,Cold Coffee with Ice Cream,ਕੋਲਡ ਕੌਫੀ ਨਾਲ ਆਇਸ ਕਰੀਮ,160,TRUE,FALSE,32
+SG033,Beverages,Kadni Milk (Hot),ਕਾੜ੍ਹਨੀ ਦਾ ਗਰਮ ਦੁੱਧ,70,TRUE,FALSE,33
+SG034,Beverages,Kadni Kesar Badam Milk (Cold),ਕਾੜ੍ਹਨੀ ਦਾ ਕੇਸਰ ਬਦਾਮ ਵਾਲਾ ਠੰਡਾ ਦੁੱਧ,120,TRUE,FALSE,34
+SG035,Beverages,Lassi Sweet,ਮਿੱਠੀ ਲੱਸੀ,70,TRUE,FALSE,35
+SG036,Beverages,Lassi Salted,ਨਮਕੀਨ ਲੱਸੀ,70,TRUE,FALSE,36
+SG037,Shakes,Banana Milk Shake,ਬਨਾਨਾ ਮਿਲਕ ਸ਼ੇਕ,100,TRUE,FALSE,37
+SG038,Shakes,Strawberry Milk Shake,ਸਟਰਾਬੇਰੀ ਮਿਲਕ ਸ਼ੇਕ,220,TRUE,FALSE,38
+SG039,Shakes,Vanilla Milk Shake,ਵਨੀਲਾ ਮਿਲਕ ਸ਼ੇਕ,200,TRUE,FALSE,39
+SG040,Shakes,Butterscotch Milk Shake,ਬਟਰ ਸਕੌਚ ਮਿਲਕ ਸ਼ੇਕ,240,TRUE,FALSE,40
+SG041,Snacks,Bread Pakora,ਬਰੈੱਡ ਪਕੌੜਾ,60,TRUE,FALSE,41
+SG042,Snacks,French Fries,ਫ੍ਰੈਂਚ ਫ੍ਰਾਈਜ਼,160,TRUE,FALSE,42
+SG043,Snacks,Mix Pakora (Full),ਮਿਕਸ ਪਕੌੜਾ,220,TRUE,FALSE,43
+SG044,Snacks,Mix Pakora (Half),ਮਿਕਸ ਪਕੌੜਾ,140,TRUE,FALSE,44
+SG045,Snacks,Cheese Finger,ਚੀਜ਼ ਫਿੰਗਰ,260,TRUE,FALSE,45
+SG046,Snacks,"Paneer Pakora (Full, 10 Pcs)",ਪਨੀਰ ਪਕੌੜਾ,360,TRUE,FALSE,46
+SG047,Snacks,"Paneer Pakora (Half, 5 Pcs)",ਪਨੀਰ ਪਕੌੜਾ,200,TRUE,FALSE,47
+SG048,Burgers,Veg Burger,ਵੈੱਜ ਬਰਗਰ,80,TRUE,FALSE,48
+SG049,Burgers,Noodle Burger,ਨੂਡਲ ਬਰਗਰ,90,TRUE,FALSE,49
+SG050,Momos,Steam Momos (10 Pcs),ਸਟੀਮ ਮੋਮੋਜ਼,180,TRUE,FALSE,50
+SG051,Momos,Fried Momos (10 Pcs),ਫਰਾਇਡ ਮੋਮੋਜ਼,210,TRUE,FALSE,51
+SG052,Momos,Chilli Momos (10 Pcs),ਚਿੱਲੀ ਮੋਮੋਜ਼,260,TRUE,FALSE,52
+SG053,Pasta,Veg Pasta,ਵੈੱਜ ਪਾਸਤਾ,190,TRUE,FALSE,53
+SG054,Pasta,Red Pasta,ਰੈੱਡ ਪਾਸਤਾ,180,TRUE,FALSE,54
+SG055,Pasta,White Pasta,ਵਾਈਟ ਪਾਸਤਾ,190,TRUE,FALSE,55
+SG056,Papad,Roasted Papad (2 Pcs),ਰੋਸਟਡ ਪਾਪੜ,30,TRUE,FALSE,56
+SG057,Papad,Masala Papad (2 Pcs),ਮਸਾਲਾ ਪਾਪੜ,60,TRUE,FALSE,57
+SG058,Papad,Chana Chaat,ਚਨਾ ਚਾਟ,120,TRUE,FALSE,58
+SG059,Chinese Snacks,Veg Noodles,ਵੈੱਜ ਨੂਡਲਜ਼,210,TRUE,FALSE,59
+SG060,Chinese Snacks,Veg Spring Roll,ਵੈੱਜ ਸਪਰਿੰਗ ਰੋਲ,210,TRUE,FALSE,60
+SG061,Chinese Snacks,Veg Manchurian (Dry),ਵੈੱਜ ਮੰਚੂਰੀਅਨ (ਡਰਾਈ),240,TRUE,FALSE,61
+SG062,Chinese Snacks,Chilli Garlic Noodles,ਚਿੱਲੀ ਗਾਰਲਿਕ ਨੂਡਲਜ਼,230,TRUE,FALSE,62
+SG063,Chinese Snacks,Veg Manchurian (Gravy),ਵੈੱਜ ਮੰਚੂਰੀਅਨ (ਗਰੇਵੀ),260,TRUE,FALSE,63
+SG064,Chinese Snacks,Hakka Noodles,ਹਾਕਾ ਨੂਡਲਜ਼,230,TRUE,FALSE,64
+SG065,Chinese Snacks,Cheese Special Noodles,ਚੀਜ਼ ਸਪੈਸ਼ਲ ਨੂਡਲਜ਼,280,TRUE,FALSE,65
+SG066,Chinese Snacks,Mushroom Chilli (Dry),ਮਸ਼ਰੂਮ ਚਿੱਲੀ (ਡਰਾਈ),310,TRUE,FALSE,66
+SG067,Chinese Snacks,Mushroom Chilli (Gravy),ਮਸ਼ਰੂਮ ਚਿੱਲੀ (ਗਰੇਵੀ),320,TRUE,FALSE,67
+SG068,Chinese Snacks,Cheese Corn Roll,ਚੀਜ਼ ਕੋਰਨ ਰੋਲ,260,TRUE,FALSE,68
+SG069,Chinese Snacks,Cheese Chilli (Dry),ਚੀਜ਼ ਚਿੱਲੀ (ਡਰਾਈ),380,TRUE,FALSE,69
+SG070,Chinese Snacks,Cheese Chilli (Gravy),ਚੀਜ਼ ਚਿੱਲੀ (ਗਰੇਵੀ),390,TRUE,FALSE,70
+SG071,Chinese Snacks,Paneer Singhapuri,ਪਨੀਰ ਸਿੰਘਾਪੁਰੀ,400,TRUE,FALSE,71
+SG072,Soups,Veg Manchow,ਵੈੱਜ ਮੰਚੋ,90,TRUE,FALSE,72
+SG073,Soups,Sweet Corn,ਸਵੀਟ ਕੌਰਨ,90,TRUE,FALSE,73
+SG074,Chaat Counter,Golgappe (4 Pc),ਗੋਲਗੱਪੇ,30,TRUE,FALSE,74
+SG075,Chaat Counter,Dahi Golgappe (5 Pc),ਦਹੀਂ ਗੋਲਗੱਪੇ ਆਟੇ ਵਾਲੇ,80,TRUE,FALSE,75
+SG076,Chaat Counter,Dahi Bhalla,ਦਹੀਂ ਭੱਲਾ,100,TRUE,FALSE,76
+SG077,Chaat Counter,Dahi Bhalla Chaat Papdi,ਦਹੀਂ ਭੱਲਾ ਚਾਟ ਪਾਪੜੀ,120,TRUE,FALSE,77
+SG078,Chaat Counter,Chaat Papdi Dahi Golgappe,ਚਾਟ ਪਾਪੜੀ ਦਹੀਂ ਗੋਲਗੱਪੇ,100,TRUE,FALSE,78
+SG079,Chaat Counter,Golgappe Suji (4 Pc),ਗੋਲਗੱਪੇ ਸੂਜੀ,40,TRUE,FALSE,79
+SG080,Chaat Counter,Suji Golgappe (5 Pc),ਦਹੀਂ ਗੋਲਗੱਪੇ ਸੂਜੀ ਵਾਲੇ,100,TRUE,FALSE,80
+SG081,Chaat Counter,Chaat Papdi,ਚਾਟ ਪਾਪੜੀ,80,TRUE,FALSE,81
+SG082,Chaat Counter,"Golgappe (Any, 2 Pc)",ਗੋਲਗੱਪੇ,15,TRUE,FALSE,82
+SG083,Chaat Counter,Tikki Chaat (2 Pcs),ਟਿੱਕੀ ਚਾਟ,100,TRUE,FALSE,83
+SG084,Tandoori,Mushroom Tikka,ਮਸ਼ਰੂਮ ਟਿੱਕਾ,460,TRUE,FALSE,84
+SG085,Tandoori,Mushroom Malai Tikka,ਮਸ਼ਰੂਮ ਮਲਾਈ ਟਿੱਕਾ,480,TRUE,FALSE,85
+SG086,Tandoori,Paneer Tikka,ਪਨੀਰ ਟਿੱਕਾ,540,TRUE,FALSE,86
+SG087,Tandoori,Paneer Malai Tikka,ਪਨੀਰ ਮਲਾਈ ਟਿੱਕਾ,560,TRUE,FALSE,87
+SG088,Salad,Onion Salad,ਪਿਆਜ ਸਲਾਦ,70,TRUE,FALSE,88
+SG089,Salad,Green Salad,ਹਰਾ ਸਲਾਦ,80,TRUE,FALSE,89
+SG090,Salad,Cucumber Salad,ਖੀਰਾ ਸਲਾਦ,90,TRUE,FALSE,90
+SG091,Raita,Plain Dahi (Portion),ਪਲੇਨ ਦਹੀਂ,90,TRUE,FALSE,91
+SG092,Raita,Plain Raita,ਪਲੇਨ ਰਾਇਤਾ,100,TRUE,FALSE,92
+SG093,Raita,Boondi Raita,ਬੂੰਦੀ ਰਾਇਤਾ,120,TRUE,FALSE,93
+SG094,Raita,Mix Raita,ਮਿਕਸ ਰਾਇਤਾ,130,TRUE,FALSE,94
+SG095,Rice,Steam Rice,ਸਟੀਮ ਰਾਇਸ,140,TRUE,FALSE,95
+SG096,Rice,Jeera Rice,ਜੀਰਾ ਰਾਇਸ,150,TRUE,FALSE,96
+SG097,Rice,Mutter Pulao,ਮਟਰ ਪੁਲਾਓ,190,TRUE,FALSE,97
+SG098,Rice,Veg Pulao,ਵੈੱਜ ਪੁਲਾਓ,200,TRUE,FALSE,98
+SG099,Rice,Veg Fried Rice,ਵੈੱਜ ਫਰਾਇਡ ਰਾਇਸ,240,TRUE,FALSE,99
+SG100,Rice,Veg Biryani,ਵੈੱਜ ਬਿਰਯਾਨੀ,380,TRUE,FALSE,100
+SG101,Main Course,Kadhi Pakora,ਕੜੀ ਪਕੌੜਾ,310,TRUE,FALSE,101
+SG102,Main Course,Jeera Aloo,ਜੀਰਾ ਆਲੂ,310,TRUE,FALSE,102
+SG103,Main Course,Mix Veg,ਮਿਕਸ ਵੈੱਜ,380,TRUE,FALSE,103
+SG104,Main Course,Chana Masala,ਚਨਾ ਮਸਾਲਾ,340,TRUE,FALSE,104
+SG105,Main Course,Yellow Dal Tadka,ਪੀਲੀ ਦਾਲ ਤੜਕਾ,320,TRUE,FALSE,105
+SG106,Main Course,Black Dal Tadka,ਕਾਲੀ ਦਾਲ ਤੜਕਾ,320,TRUE,FALSE,106
+SG107,Main Course,Tauri Black Dal,ਤੌੜੀ ਦੀ ਕਾਲੀ ਦਾਲ,300,TRUE,FALSE,107
+SG108,Main Course,Dal Makhni,ਦਾਲ ਮੱਖਣੀ,310,TRUE,FALSE,108
+SG109,Main Course,Seasonal Saag Paneer,ਮੌਸਮੀ ਸਾਗ ਪਨੀਰ,440,TRUE,FALSE,109
+SG110,Main Course,Mutter Paneer,ਮਟਰ ਪਨੀਰ,380,TRUE,FALSE,110
+SG111,Main Course,Mushroom Mutter,ਮਸ਼ਰੂਮ ਮਟਰ,380,TRUE,FALSE,111
+SG112,Main Course,Mushroom Do Pyaza,ਮਸ਼ਰੂਮ ਦੋ ਪਿਆਜਾ,380,TRUE,FALSE,112
+SG113,Main Course,Mushroom Masala,ਮਸ਼ਰੂਮ ਮਸਾਲਾ,410,TRUE,FALSE,113
+SG114,Main Course,Malai Kofta (Red),ਮਲਾਈ ਕੋਫਤਾ (ਰੈੱਡ),440,TRUE,FALSE,114
+SG115,Main Course,Seasonal Saag,ਸੀਜ਼ਨਲ ਸਾਗ,380,TRUE,FALSE,115
+SG116,Main Course,Cheese Tomato,ਚੀਜ਼ ਟਮੈਟੋ,430,TRUE,FALSE,116
+SG117,Main Course,Paneer Taka-Tak,ਪਨੀਰ ਟਕਾ-ਟਕ,440,TRUE,FALSE,117
+SG118,Main Course,Paneer Lababdar,ਪਨੀਰ ਲਬਾਬਦਾਰ,450,TRUE,FALSE,118
+SG119,Main Course,Kadahi Paneer,ਕੜਾਹੀ ਪਨੀਰ,440,TRUE,FALSE,119
+SG120,Main Course,Shahi Paneer,ਸ਼ਾਹੀ ਪਨੀਰ,480,TRUE,FALSE,120
+SG121,Main Course,Paneer Masala,ਪਨੀਰ ਮਸਾਲਾ,430,TRUE,FALSE,121
+SG122,Main Course,Paneer Do Pyaza,ਪਨੀਰ ਦੋ ਪਿਆਜਾ,440,TRUE,FALSE,122
+SG123,Main Course,Paneer Bhurji,ਪਨੀਰ ਭੁਰਜੀ,480,TRUE,FALSE,123
+SG124,Main Course,Paneer Makhni,ਪਨੀਰ ਮੱਖਣੀ,480,TRUE,FALSE,124
+SG125,Main Course,Paneer Butter Masala,ਪਨੀਰ ਬਟਰ ਮਸਾਲਾ,440,TRUE,FALSE,125
+SG126,Main Course,Paneer Tikka Butter Masala,ਪਨੀਰ ਟਿੱਕਾ ਬਟਰ ਮਸਾਲਾ,480,TRUE,FALSE,126
+SG127,Chapatis,Plain Naan,ਪਲੇਨ ਨਾਨ,40,TRUE,FALSE,127
+SG128,Chapatis,Butter Naan,ਬਟਰ ਨਾਨ,60,TRUE,FALSE,128
+SG129,Chapatis,Garlic Naan,ਗਾਰਲਿਕ ਨਾਨ,60,TRUE,FALSE,129
+SG130,Chapatis,Tandoori Roti,ਤੰਦੂਰੀ ਰੋਟੀ,15,TRUE,FALSE,130
+SG131,Chapatis,Butter Roti,ਮੱਖਣ ਰੋਟੀ,20,TRUE,FALSE,131
+SG132,Chapatis,Missi Roti,ਮਿੱਸੀ ਰੋਟੀ,40,TRUE,FALSE,132
+SG133,Chapatis,Laccha Parantha,ਲੱਛਾ ਪਰੌਂਠਾ,60,TRUE,FALSE,133
+SG134,Chapatis,Cream Roti,ਕਰੀਮ ਰੋਟੀ,40,TRUE,FALSE,134
+SG135,Chapatis,Tawa Roti,ਤਵਾ ਰੋਟੀ,20,TRUE,FALSE,135
+SG136,Chapatis,Seasonal Makki Roti,ਮੌਸਮੀ ਮੱਕੀ ਰੋਟੀ,40,TRUE,FALSE,136
+SG137,Hara Special,Tauri Di Daal Yellow,ਹਾਰੇ ਦੀ ਦਾਲ (ਪੀਲੀ),290,TRUE,FALSE,137
+SG138,Hara Special,Tauri Di Daal Black,ਹਾਰੇ ਦੀ ਦਾਲ (ਕਾਲੀ),300,TRUE,FALSE,138
+SG139,Hara Special,Tauri Wale Kadhi Pakora,ਹਾਰੇ ਦਾ ਕੜੀ ਪਕੌੜਾ,290,TRUE,FALSE,139
+SG140,Hara Special,Aloo Pakora,ਹਾਰੇ ਦੇ ਆਲੂ ਪਕੌੜੇ,310,TRUE,FALSE,140
+SG141,Hara Special,Rajmah,ਹਾਰੇ ਵਾਲੇ ਰਾਜਮਾਂਹ,310,TRUE,FALSE,141
+SG142,Hara Special,Kadni Wala Dahi (Bowl),ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਲਾਲ ਦਹੀਂ,60,TRUE,FALSE,142
+SG143,Hara Special,Kadni Wali Kheer,ਕਾੜ੍ਹਨੀ ਵਾਲੀ ਖੀਰ,70,TRUE,FALSE,143
+SG144,Hara Special,Kadni Wali Lassi (1 Ltr),ਕਾੜ੍ਹਨੀ ਵਾਲੀ ਲੱਸੀ,100,TRUE,FALSE,144
+SG145,Hara Special,Kadni Hot Milk,ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਗਰਮ ਦੁੱਧ,70,TRUE,FALSE,145
+SG146,Hara Special,Kadni Cold Milk (Kesar/Badam),ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਕੇਸਰ ਬਦਾਮ ਦੁੱਧ,120,TRUE,FALSE,146
+SG147,Hara Special,Kadni Butter (1 Pc),ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਮੱਖਣ,40,TRUE,FALSE,147
+SG148,Sweets,Hot Gulab Jamun (1 Pc),ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ,40,TRUE,FALSE,148
+SG149,Sweets,Kadni Wali Kheer (Cold),ਕਾੜ੍ਹਨੀ ਵਾਲੀ ਖੀਰ (ਠੰਡੀ),70,TRUE,FALSE,149
+SG150,Sweets,Hot Gulab Jamun with Kheer,ਗਰਮ ਗੁਲਾਬ ਜਾਮੁਨ ਖੀਰ ਨਾਲ,100,TRUE,FALSE,150
+SG151,Sweets,Shakar Ghee (1 Bowl),ਸ਼ੱਕਰ ਘਿਉ,120,TRUE,FALSE,151
+SG152,Ice Cream,Vanilla,ਵਨੀਲਾ,50,TRUE,FALSE,152
+SG153,Ice Cream,Strawberry,ਸਟਰੌਬੇਰੀ,50,TRUE,FALSE,153
+SG154,Ice Cream,Butterscotch,ਬਟਰ ਸਕੌਚ,70,TRUE,FALSE,154
+SG155,Ice Cream,Mix Fruit,ਮਿਕਸ ਫਰੂਟ,80,TRUE,FALSE,155
+SG156,Ice Cream,Matka Kulfi,ਮਟਕਾ ਕੁਲਫੀ,MRP,TRUE,FALSE,156
+SG157,Ice Cream,Tutti Frutti Ice Cream,ਟੂਟੀ ਫਰੂਟੀ ਆਇਸ ਕਰੀਮ,120,TRUE,FALSE,157
+SG158,Sanjha Ghar Special,Snacks (Choice of Our Chef),ਸਨੈਕਸ,800,TRUE,FALSE,158
+SG159,Sanjha Ghar Special,Main Course (Choice of Our Chef),ਮੇਨ ਕੋਰਸ,600,TRUE,FALSE,159
+SG160,Special Combos,"Hara Thali (Black Dal, Aloo Pakora, Kadhi Pakora, Kadni Dahi, Kadni Kheer, Tandoori Roti)",,399,TRUE,FALSE,160
+SG161,Special Combos,"Sanjha Ghar Special Thali (Kadahi Paneer, Dal Makhni, Dahi, Plain Rice, 4 Tandoori Chapati, Salad, Gulab Jamun)",,499,TRUE,FALSE,161
+SG162,Special Combos,"Special Seasonal Saag Thali (Saag, 2 Makki Roti, 1 Pc Kadni Makhan, 1 Glass Lassi)",,399,TRUE,FALSE,162
+SG163,Home Made Products (Takeaway Only),Saag Desi Ghee Tadka (1 Portion),ਸਾਗ ਦੇਸੀ ਘਿਉ ਤੜਕਾ,380,TRUE,FALSE,163
+SG164,Home Made Products (Takeaway Only),Plain Saag (1 Portion),ਪਲੇਨ ਸਾਗ,300,TRUE,FALSE,164
+SG165,Home Made Products (Takeaway Only),Makki Di Roti (1 Pc),ਮੱਕੀ ਦੀ ਰੋਟੀ,40,TRUE,FALSE,165
+SG166,Home Made Products (Takeaway Only),Home Made Kadni Sahiwal Cow Butter (250 g),ਘਰ ਦਾ ਬਣਿਆ ਕਾੜ੍ਹਨੀ ਦਾ ਸਾਹੀਵਾਲ ਗਾਂ ਦਾ ਮੱਖਣ,500,TRUE,FALSE,166
+SG167,Home Made Products (Takeaway Only),Butter Kadni Mix (250 g),ਮੱਖਣ ਕਾੜ੍ਹਨੀ (ਮਿਕਸ),300,TRUE,FALSE,167
+SG168,Home Made Products (Takeaway Only),Home Made Dahi (1 kg),ਘਰ ਦਾ ਬਣਿਆ ਦਹੀਂ,140,TRUE,FALSE,168
+SG169,Home Made Products (Takeaway Only),Home Made Kadni Dahi (1 kg),ਘਰ ਦਾ ਬਣਿਆ ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਦਹੀਂ,160,TRUE,FALSE,169
+SG170,Home Made Products (Takeaway Only),Chatti Di Lassi (1 Ltr),ਚਾਟੀ ਦੀ ਲੱਸੀ,100,TRUE,FALSE,170
+SG171,Home Made Products (Takeaway Only),Kadni Desi Ghee Mix (1 Ltr),ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਦੇਸੀ ਘਿਉ,2000,TRUE,FALSE,171
+SG172,Home Made Products (Takeaway Only),Kadni Desi Ghee Sahiwal (1 Ltr),ਕਾੜ੍ਹਨੀ ਵਾਲਾ ਦੇਸੀ ਘਿਉ (ਸਾਹੀਵਾਲ),3500,TRUE,FALSE,172
+SG173,Home Made Products (Takeaway Only),Paneer (1 kg),ਪਨੀਰ,600,TRUE,FALSE,173

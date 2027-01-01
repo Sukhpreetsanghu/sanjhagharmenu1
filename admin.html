@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sanjha Ghar Admin</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main id="menu"><h2>Menu Admin</h2><p id="msg" role="status"></p>
+<div id="login" class="row"><input id="pw" type="password" placeholder="Password" aria-label="Password"><button id="go">Log in</button></div>
+<div id="panel" hidden><div class="row"><input id="find" placeholder="Search items or category"><button id="new">+ Add item</button></div><div id="list"></div></div></main>
+<dialog id="edit"><h2>Item</h2>
+<label>English name<input id="item_name"></label><label>Punjabi name<input id="punjabi_name"></label><label>Category<input id="category" list="cl"></label><datalist id="cl"></datalist>
+<label>Price (number or MRP)<input id="price"></label><label>Display order<input id="sort_order" type="number"></label>
+<p><label><input type="checkbox" id="available" style="width:auto"> Available</label> <label><input type="checkbox" id="featured" style="width:auto"> Featured</label></p>
+<p id="err" role="alert"></p><div class="row"><button id="save">Save</button><button id="del">Delete</button><form method="dialog"><button>Cancel</button></form></div></dialog>
+<script src="js/config.js"></script><script src="js/admin.js"></script></body></html>
